@@ -1,8 +1,0 @@
-# environment.yml
-channels:
-  - conda-forge
-dependencies:
-  - python
-  - numpy
-  - scikit-learn
-  - scipy.stats
