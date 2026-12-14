@@ -74,3 +74,7 @@ def acerbi_szekely_z2_t(loss_array, VaR_array, vol_array, df, p): # This will us
     
     z2 = 1 - (weighted_loss_days / ES_array).sum()
     return z2
+
+
+
+    
